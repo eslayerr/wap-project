@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIE FINDER</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div id = "topbar">
+        <h1> Movie Finder</h1>
+        <div id = "rhs">
+        <span style="color:white; font-size:0.9rem"> ❤️<b id = "fcnt">0</b></span>
+        <button onclick="darkMode()">>🌙 Dark </button>
+    </div>
+    </div>
+
+
+    <div id="mid">
+        <input type = "text" id = "sbox" placeholder=" type a moviee...." />
+        <div id="fltrs">
+            <select id="g">
+                <option value="">Genre</option>
+                <option value="Action">Action</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Drama">Drama</option>
+                <option value="Horror">Horror</option>
+                <option value="Thriller">Thriller</option>
+                <option value="Romance">Romance</option>
+                <option value="Animation">Animaton</option>
+            </select>
+
+
+              <select id="y">
+                <option value="">Year</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="2021">2021</option>
+                <option value="2020">2020</option>
+                <option value="b4">Before 2020</option>
+              </select>
+
+
+
+              <select id="srt">
+                <option value="">Sort</option>
+                <option value="az">A-Z</option>
+                <option value="za">Z-A</option>
+                <option value="nw">Newest</option>
+                <option value="od">Oldest</option>
+                <option value="ch">Cheap first</option>
+                <option value="ex">Expensive first</option>
+
+              </select>
+
+
+
+              <button id="fb" onclick="favView">❤️</button>
+        </div>
+    </div>
+
+
+
+    <!-- spinny thing -->
+     <div id="ld" style="display:none">
+        <div id="spn"></div>
+        <p style="color:grey;text-align: center;"> loadingg...</p>
+     </div>
+
+
+
+     <p id="nope" style="display: none;text-align:center;padding:30px; color:#aaa">nothing found 😅 </p>
+
+
+     <div id="crd"> </div>
+     <div id="pager"></div>
+
+
+     <div id="pop" style="display:none" onclick="bgClick(event)">
+        <div id="pbox">
+            <button onclick="document.getElementById('pop').style.display='none'" id="cls">x</button>
+            <div id="pinfo">    </div>
+        </div>
+     </div>
+
+
+
+     <script src="script.js"></script>
+
+</body>
+</html>
